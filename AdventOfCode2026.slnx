@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/_root/">
+    <File Path=".editorconfig" />
+    <File Path=".gitattributes" />
+    <File Path=".gitignore" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="AdventOfCode2026.Tests/AdventOfCode2026.Tests.csproj" />
+  <Project Path="AdventOfCode2026/AdventOfCode2026.csproj" />
+</Solution>
