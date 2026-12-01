@@ -7,6 +7,8 @@
     <Nullable>enable</Nullable>
     <IsPackable>false</IsPackable>
     <RootNamespace>AdventOfCode2026.Test</RootNamespace>
+    <!-- Required while .NET's build system does not support SHA-256-enabled Git repositories -->
+    <SuppressImplicitGitSourceLink>true</SuppressImplicitGitSourceLink>
   </PropertyGroup>
 
   <ItemGroup>
