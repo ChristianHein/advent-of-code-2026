@@ -10,47 +10,54 @@ public class PuzzleTest
 
     private readonly string[] _exampleInput =
     [
-        "1000",
-        "2000",
-        "3000",
-        "",
-        "4000",
-        "",
-        "5000",
-        "6000",
-        "",
-        "7000",
-        "8000",
-        "9000",
-        "",
-        "10000"
+        "57",
+        "57",
+        "55",
+        "57",
+        "76",
+        "78",
+        "57",
+        "45",
+        "43",
+        "78",
+        "43",
+        "76",
+        "43",
+        "78",
+        "57",
+        "45",
+        "57",
+        "76",
+        "43",
+        "43",
+        "76"
     ];
 
     [Test]
     public void UseExampleInput_Part1SolutionCorrect()
     {
         var puzzle = new Puzzle(_exampleInput);
-        Assert.That(puzzle.Part1Solution(), Is.EqualTo("24000"));
+        Assert.That(puzzle.Part1Solution(), Is.EqualTo("186276"));
     }
 
     [Test]
     public void UseRealInput_Part1Solution_IsCorrect()
     {
         var puzzle = new Puzzle(_realInput);
-        Assert.That(puzzle.Part1Solution(), Is.EqualTo("68787"));
+        Assert.That(puzzle.Part1Solution(), Is.EqualTo("128108430"));
     }
 
     [Test]
     public void UseExampleInput_Part2SolutionCorrect()
     {
         var puzzle = new Puzzle(_exampleInput);
-        Assert.That(puzzle.Part2Solution(), Is.EqualTo("45000"));
+        Assert.That(puzzle.Part2Solution(), Is.EqualTo("193050"));
     }
 
     [Test]
     public void UseRealInput_Part2Solution_IsCorrect()
     {
         var puzzle = new Puzzle(_realInput);
-        Assert.That(puzzle.Part2Solution(), Is.EqualTo("198041"));
+        Assert.That(puzzle.Part2Solution(), Is.EqualTo("511511116"));
     }
 }

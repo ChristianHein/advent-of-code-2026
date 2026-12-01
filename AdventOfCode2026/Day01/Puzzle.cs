@@ -1,46 +1,42 @@
-﻿using Microsoft.VisualBasic.CompilerServices;
-
-namespace AdventOfCode2026.Day01;
+﻿namespace AdventOfCode2026.Day01;
 
 public class Puzzle(string[] input) : BasePuzzle(input)
 {
     public override int Number => 1;
 
-    private List<int> ParseCalorieSums()
+    private record struct ElvenThings(long Id, int Occurrences);
+
+    private List<ElvenThings> ParseInput()
     {
-        var sums = new List<int>();
-        var currentSum = 0;
-        foreach (var line in Input)
-        {
-            if (line != "")
-            {
-                currentSum += int.Parse(line);
-            }
-            else
-            {
-                sums.Add(currentSum);
-                currentSum = 0;
-            }
-        }
-
-        if (currentSum > 0)
-        {
-            sums.Add(currentSum);
-        }
-
-        return sums;
+        return
+        [
+            .. Input
+                .Select(long.Parse)
+                .GroupBy(k => k)
+                .Select(g => new ElvenThings(g.Key, g.Count()))
+        ];
     }
 
     public override string Part1Solution()
     {
-        return ParseCalorieSums().Max().ToString();
+        var things = ParseInput();
+        things.Sort((a, b) => a.Occurrences.CompareTo(b.Occurrences));
+        things.Reverse();
+
+        var max1Id = things[0].Id;
+        var max2Id = things[1].Id;
+        var max3Id = things[2].Id;
+        return (max1Id * max2Id * max3Id).ToString();
     }
 
     public override string Part2Solution()
     {
-        var sums = ParseCalorieSums();
-        sums.Sort();
-        sums.Reverse();
-        return sums[..3].Sum().ToString();
+        var things = ParseInput();
+        things.Sort((a, b) => a.Occurrences.CompareTo(b.Occurrences));
+
+        var min1Id = things[0].Id;
+        var min2Id = things[1].Id;
+        var min3Id = things[2].Id;
+        return (min1Id * min2Id * min3Id).ToString();
     }
 }
