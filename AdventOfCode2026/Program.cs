@@ -2,11 +2,18 @@
 using AdventOfCode2026;
 
 PrintDay1Solution();
+PrintDay2Solution();
 return;
 
 static void PrintDay1Solution()
 {
     var puzzle = new AdventOfCode2026.Day01.Puzzle(File.ReadAllLines("Day01/input"));
+    Console.WriteLine(FormatDaySolutions(puzzle));
+}
+
+static void PrintDay2Solution()
+{
+    var puzzle = new AdventOfCode2026.Day02.Puzzle(File.ReadAllLines("Day02/input"));
     Console.WriteLine(FormatDaySolutions(puzzle));
 }
 
