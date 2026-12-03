@@ -26,13 +26,13 @@ static void PrintDay3Solution()
 
 static string FormatDaySolutions(BasePuzzle puzzle, bool printExecutionTimes = true)
 {
-    var watch = Stopwatch.StartNew();
+    var watch1 = Stopwatch.StartNew();
     var part1Solution = puzzle.Part1Solution();
-    var part1ElapsedMs = watch.ElapsedMilliseconds;
+    var part1ElapsedMs = watch1.ElapsedMilliseconds;
 
-    watch = Stopwatch.StartNew();
+    var watch2 = Stopwatch.StartNew();
     var part2Solution = puzzle.Part2Solution();
-    var part2ElapsedMs = watch.ElapsedMilliseconds;
+    var part2ElapsedMs = watch2.ElapsedMilliseconds;
 
     var output = $"Day {puzzle.Number:00}{Environment.NewLine}";
 
