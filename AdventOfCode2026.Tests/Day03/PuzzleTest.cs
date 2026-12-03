@@ -184,18 +184,19 @@ public class PuzzleTest
     [Test]
     public void UseExampleInput_Part1SolutionCorrect()
     {
-        // @formatter:off
-        var puzzle1 = new Puzzle(_exampleInput1); Assert.That(puzzle1.Part1Solution(), Is.EqualTo("1"));
-        var puzzle2 = new Puzzle(_exampleInput2); Assert.That(puzzle2.Part1Solution(), Is.EqualTo("1"));
-        var puzzle3 = new Puzzle(_exampleInput3); Assert.That(puzzle3.Part1Solution(), Is.EqualTo("1"));
-        var puzzle4 = new Puzzle(_exampleInput4); Assert.That(puzzle4.Part1Solution(), Is.EqualTo("1"));
-        var puzzle5 = new Puzzle(_exampleInput5); Assert.That(puzzle5.Part1Solution(), Is.EqualTo("2"));
-        var puzzle6 = new Puzzle(_exampleInput6); Assert.That(puzzle6.Part1Solution(), Is.EqualTo("2"));
-        var puzzle7 = new Puzzle(_exampleInput7); Assert.That(puzzle7.Part1Solution(), Is.EqualTo("2"));
-        var puzzle8 = new Puzzle(_exampleInput8); Assert.That(puzzle8.Part1Solution(), Is.EqualTo("2"));
-        var puzzle9 = new Puzzle(_exampleInput9); Assert.That(puzzle9.Part1Solution(), Is.EqualTo("5"));
-        var puzzle10 = new Puzzle(_exampleInput10); Assert.That(puzzle10.Part1Solution(), Is.EqualTo("30"));
-        // @formatter:on
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(new Puzzle(_exampleInput1).Part1Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput2).Part1Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput3).Part1Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput4).Part1Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput5).Part1Solution(), Is.EqualTo("2"));
+            Assert.That(new Puzzle(_exampleInput6).Part1Solution(), Is.EqualTo("2"));
+            Assert.That(new Puzzle(_exampleInput7).Part1Solution(), Is.EqualTo("2"));
+            Assert.That(new Puzzle(_exampleInput8).Part1Solution(), Is.EqualTo("2"));
+            Assert.That(new Puzzle(_exampleInput9).Part1Solution(), Is.EqualTo("5"));
+            Assert.That(new Puzzle(_exampleInput10).Part1Solution(), Is.EqualTo("30"));
+        }
     }
 
     [Test]
@@ -208,16 +209,17 @@ public class PuzzleTest
     [Test]
     public void UseExampleInput_Part2SolutionCorrect()
     {
-        // @formatter:off
-        var puzzle1 = new Puzzle(_exampleInput11); Assert.That(puzzle1.Part2Solution(), Is.EqualTo("1"));
-        var puzzle2 = new Puzzle(_exampleInput12); Assert.That(puzzle2.Part2Solution(), Is.EqualTo("1"));
-        var puzzle3 = new Puzzle(_exampleInput13); Assert.That(puzzle3.Part2Solution(), Is.EqualTo("1"));
-        var puzzle4 = new Puzzle(_exampleInput14); Assert.That(puzzle4.Part2Solution(), Is.EqualTo("1"));
-        var puzzle5 = new Puzzle(_exampleInput15); Assert.That(puzzle5.Part2Solution(), Is.EqualTo("6"));
-        var puzzle6 = new Puzzle(_exampleInput16); Assert.That(puzzle6.Part2Solution(), Is.EqualTo("6"));
-        var puzzle7 = new Puzzle(_exampleInput17); Assert.That(puzzle7.Part2Solution(), Is.EqualTo("5"));
-        var puzzle8 = new Puzzle(_exampleInput18); Assert.That(puzzle8.Part2Solution(), Is.EqualTo("196"));
-        // @formatter:on
+        using (Assert.EnterMultipleScope())
+        {
+            Assert.That(new Puzzle(_exampleInput11).Part2Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput12).Part2Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput13).Part2Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput14).Part2Solution(), Is.EqualTo("1"));
+            Assert.That(new Puzzle(_exampleInput15).Part2Solution(), Is.EqualTo("6"));
+            Assert.That(new Puzzle(_exampleInput16).Part2Solution(), Is.EqualTo("6"));
+            Assert.That(new Puzzle(_exampleInput17).Part2Solution(), Is.EqualTo("5"));
+            Assert.That(new Puzzle(_exampleInput18).Part2Solution(), Is.EqualTo("196"));
+        }
     }
 
     [Test]
