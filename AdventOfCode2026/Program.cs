@@ -29,17 +29,21 @@ static string FormatDaySolutions(BasePuzzle puzzle, bool printExecutionTimes = t
 
     var output = $"Day {puzzle.Number:00}{Environment.NewLine}";
 
-    output += $"  Part 1 solution: '{part1Solution}'{Environment.NewLine}";
+    output += $"  Part 1 solution: '{part1Solution}'";
     if (printExecutionTimes)
     {
-        output += $"  (execution time: {part1ElapsedMs} ms){Environment.NewLine}";
+        output += $"\t\t(execution time: {part1ElapsedMs} ms)";
     }
 
-    output += $"  Part 2 solution: '{part2Solution}'{Environment.NewLine}";
+    output += Environment.NewLine;
+
+    output += $"  Part 2 solution: '{part2Solution}'";
     if (printExecutionTimes)
     {
-        output += $"  (execution time: {part2ElapsedMs} ms){Environment.NewLine}";
+        output += $"\t\t(execution time: {part2ElapsedMs} ms)";
     }
+
+    output += Environment.NewLine;
 
     return output;
 }
