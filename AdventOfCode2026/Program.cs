@@ -7,6 +7,7 @@ PrintDay3Solution();
 PrintDay4Solution();
 PrintDay5Solution();
 PrintDay6Solution();
+//PrintDay7Solution();
 return;
 
 static void PrintDay1Solution()
@@ -43,6 +44,12 @@ static void PrintDay6Solution()
 {
     var puzzle = new AdventOfCode2026.Day06.Puzzle(File.ReadAllLines("Day06/input"),
         ["47,30", "29,59", "56,35"], 2026);
+    Console.WriteLine(FormatDaySolutions(puzzle));
+}
+
+static void PrintDay7Solution()
+{
+    var puzzle = new AdventOfCode2026.Day07.Puzzle(File.ReadAllLines("Day07/input"));
     Console.WriteLine(FormatDaySolutions(puzzle));
 }
 
